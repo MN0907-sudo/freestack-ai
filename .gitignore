@@ -1,0 +1,10 @@
+.env
+venv/
+logs/
+outputs/
+__pycache__/
+*.pyc
+.n8n/
+node_modules/
+*.rpm
+*.deb
